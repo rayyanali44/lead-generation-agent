@@ -2,6 +2,14 @@
 
 An AI-powered lead generation agent that finds business leads from Google Maps, extracts contact information, and exports the results into an Excel file.
 
+## Demo
+
+![Lead Generation Agent Demo](screenshots/demo.png)
+
+## Final Excel File
+
+![Final Output Excel File](screenshots/output.png)
+
 ## Features
 
 * Accepts natural language queries
