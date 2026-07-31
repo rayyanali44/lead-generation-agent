@@ -8,7 +8,12 @@ def run_agent(user_prompt):
 
     business, location = parse_query(user_prompt)
 
+    print(f"Business: '{business}'")
+    print(f"Location: '{location}'")
+
     search_query = f"{business} {location}"
+
+    print(f"Search Query: '{search_query}'")
 
     print(f"\nSearching for: {search_query}\n")
 

@@ -40,13 +40,14 @@ def parse_query(query):
 
     response = chain.invoke({"query": query}).content
 
-    lines = response.split("\n")
+    lines = [line.strip() for line in response.split("\n") if line.strip()]
 
     business = lines[0].replace("Business:", "").strip()
     location = lines[1].replace("Location:", "").strip()
 
     # remove accidental location duplication
     if location.lower() in business.lower():
-        business = business.replace(location, "").strip()
+        business = business.lower().replace(location.lower(), "").strip()
+        business = business.title()
 
     return business, location

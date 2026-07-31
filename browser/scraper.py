@@ -141,7 +141,7 @@ def scrape_leads(query, location):
         page.goto("https://www.google.com/maps", wait_until="domcontentloaded")
 
         search_box = page.get_by_role("combobox")
-        search_box.fill(f"{query} {location}")
+        search_box.fill(query)
         search_box.press("Enter")
 
         # Wait for search results
